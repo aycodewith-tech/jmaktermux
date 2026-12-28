@@ -34,8 +34,8 @@ Everything lives in one file per platform.
 ## Installation
 
 ```bash
-git clone https://github.com/aycodewith-tech/ayt-termux.git
-cd ayt-termux
+git clone https://github.com/aycodewith-tech/jmaktermux.git
+cd jmaktermux
 
 python3 -m venv .venv
 source .venv/bin/activate
